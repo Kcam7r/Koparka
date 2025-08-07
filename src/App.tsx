@@ -177,7 +177,7 @@ function App() {
             <br />
             <span className="text-emerald-400">KOPARKOWE</span>
           </h1>
-          <p className="text-xl md:text-2xl text-gray-300 mb-10 max-w-2xl mx-auto leading-relaxed text-shadow-strong">
+          <p className="text-xl md:text-2xl text-white mb-10 max-w-2xl mx-auto leading-relaxed text-shadow-strong">
             Kompleksowe prace ziemne w Stargardzie i województwie zachodniopomorskim. 
             Doświadczenie, nowoczesny sprzęt, terminowość.
           </p>
