@@ -196,7 +196,7 @@ function App() {
         <img
           src={excavatorImage}
           alt="Koparka"
-          className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-full max-w-3xl md:max-w-4xl lg:max-w-5xl xl:max-w-6xl h-auto object-contain z-0"
+          className="absolute bottom-[-6rem] left-1/2 transform -translate-x-1/2 scale-80 w-full max-w-2xl md:max-w-3xl lg:max-w-4xl xl:max-w-5xl h-auto object-contain z-0"
         />
 
         {/* Scroll Indicator */}
