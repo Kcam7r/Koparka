@@ -172,12 +172,12 @@ function App() {
 
         {/* Hero Content (text and buttons) */}
         <div className="relative z-10 max-w-4xl mx-auto px-4 text-center w-full">
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6 animate-fade-in leading-tight">
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6 animate-fade-in leading-tight text-shadow-strong">
             <span className="text-amber-400">RZETELNE</span> USŁUGI
             <br />
             <span className="text-emerald-400">KOPARKOWE</span>
           </h1>
-          <p className="text-xl md:text-2xl text-gray-300 mb-10 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-xl md:text-2xl text-gray-300 mb-10 max-w-2xl mx-auto leading-relaxed text-shadow-strong">
             Kompleksowe prace ziemne w Stargardzie i województwie zachodniopomorskim. 
             Doświadczenie, nowoczesny sprzęt, terminowość.
           </p>
