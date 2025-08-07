@@ -162,7 +162,7 @@ function App() {
       </header>
 
       {/* Hero Section */}
-      <section className="relative h-screen overflow-hidden bg-gradient-to-br from-slate-900 via-slate-800 to-emerald-900">
+      <section className="relative min-h-[80vh] overflow-hidden bg-gradient-to-br from-slate-900 via-slate-800 to-emerald-900">
         {/* Animated Background */}
         <div className="absolute inset-0">
           <div className="absolute inset-0 bg-gradient-to-r from-amber-500/10 to-emerald-500/10"></div>
