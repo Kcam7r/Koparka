@@ -162,7 +162,7 @@ function App() {
       </header>
 
       {/* Hero Section */}
-      <section className="relative min-h-screen overflow-hidden bg-gradient-to-br from-slate-900 via-slate-800 to-emerald-900"> {/* Zmieniono min-h-[80vh] na min-h-screen */}
+      <section className="relative min-h-screen overflow-hidden bg-gradient-to-br from-slate-900 via-slate-800 to-emerald-900">
         {/* Animated Background */}
         <div className="absolute inset-0">
           <div className="absolute inset-0 bg-gradient-to-r from-amber-500/10 to-emerald-500/10"></div>
@@ -172,7 +172,7 @@ function App() {
 
         {/* Hero Content */}
         <div className="relative z-10 flex items-center justify-center h-full">
-          <div className="max-w-4xl mx-auto px-4 text-center mt-40">
+          <div className="max-w-4xl mx-auto px-4 text-center mt-60"> {/* Zmieniono mt-40 na mt-60 */}
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 animate-fade-in">
               <span className="text-amber-400">RZETELNE</span> USŁUGI
               <br />
