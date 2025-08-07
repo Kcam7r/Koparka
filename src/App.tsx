@@ -171,8 +171,8 @@ function App() {
         </div>
 
         {/* Hero Content */}
-        <div className="relative z-10 flex items-center justify-center h-full">
-          <div className="max-w-4xl mx-auto px-4 text-center mt-60"> {/* Zmieniono mt-40 na mt-60 */}
+        <div className="relative z-10 flex items-end justify-center h-full pb-40"> {/* Zmieniono items-center na items-end i dodano pb-40 */}
+          <div className="max-w-4xl mx-auto px-4 text-center"> {/* Usunięto mt-60 */}
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 animate-fade-in">
               <span className="text-amber-400">RZETELNE</span> USŁUGI
               <br />
