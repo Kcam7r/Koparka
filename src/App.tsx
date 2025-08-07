@@ -22,6 +22,7 @@ import {
   Instagram,
   Youtube
 } from 'lucide-react';
+import excavatorImage from './assets/images/excavator-no-bg.png'; // Importuj obraz
 
 function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -192,6 +193,13 @@ function App() {
             </div>
           </div>
         </div>
+
+        {/* Excavator Image */}
+        <img
+          src={excavatorImage}
+          alt="Koparka"
+          className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-full max-w-3xl md:max-w-4xl lg:max-w-5xl xl:max-w-6xl h-auto object-contain z-0"
+        />
 
         {/* Scroll Indicator */}
         <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
